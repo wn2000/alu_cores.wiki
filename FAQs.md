@@ -1,4 +1,3 @@
-# FAQs
 ## How do I use these updated cores in "One saUCE" (**ALU 1.0 ONLY**)?
 1. Put the `.so` file inside `content/retrofe/cores` folder.
 2. Edit the corresponding launcher in `content/retrofe/launchers.linux` to use the updated core.
