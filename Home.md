@@ -1,0 +1,32 @@
+# FAQs
+## How do I use these updated cores in "One saUCE" (**ALU 1.0 ONLY**)?
+1. Put the `.so` file inside `content/retrofe/cores` folder.
+2. Edit the corresponding launcher in `content/retrofe/launchers.linux` to use the updated core.
+   - For example, if you are updating the `mame2003_plus` core, edit the `mame.conf` file with a text editor.  
+     It should read something like this:
+     ```
+     executable = runlauncher.sh
+     arguments = retroarch /tmp/mame2003_plus_libretro_20210121.so "%ITEM_FILEPATH%" "%ITEM_DIRECTORY%/../medium_artwork/bezel"
+     ```  
+     Notice the `mame2003_plus_libretro_20210121.so` part, replace it with the updated `.so` file name.
+   - But how do I know which `.conf` file to edit?  
+     Go into the `content/retrofe/collections` folder and find the game collection in question, e.g., `MAME`.  
+     Inside each collection, there is a `settings.conf` file, which reads something like:
+     ```
+     ...
+     launcher = %ITEM_COLLECTION_NAME%
+     ...
+     ```
+     That tells the program to look for the file `%ITEM_COLLECTION_NAME%.conf` inside the `content/retrofe/launchers.linux` folder, where `%ITEM_COLLECTION_NAME%` is replaced by the actual collection name (case insensitive). So if the collection is `MAME`, it'll look for `mame.conf`.
+   - It's also possible to have game-specific launchers. In this case, check files inside the `launchers` folder within each collection.  
+     For example, if there's a file `content/retrofe/collections/MAME/launchers/ms4plus.conf` that reads
+     ```
+     fbneo
+     ```
+     That tells the program when launching the game `ms4plus`, it should look for `fbneo.conf` inside the `content/retrofe/launchers.linux` folder to figure out what core to use.
+
+## When building a UCE using the mame core, where should I put samples/cheats files?
+
+## When building a UCE, how do I change default "Core Options"?
+
+## How can I build my own cores?
