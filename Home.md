@@ -27,6 +27,21 @@
      That tells the program when launching the game `ms4plus`, it should look for `fbneo.conf` inside the `content/retrofe/launchers.linux` folder to figure out what core to use.
 
 ## When building a UCE using the mame core, where should I put samples/cheats files?
+### Short Answer
+1. Put a file `hiscore.dat` in the `roms` folder, can be a zero-sized file, although some games may require a valid `hiscore.dat` to correctly save hi-scores.
+2. Put `cheat.dat` and samples file inside the `roms` folder according to the following layout, using `galaga` as an example:
+   ```
+   roms
+   ├── cheat.dat
+   ├── galaga.zip
+   ├── hiscore.dat
+   └── samples
+       └── galaga.zip
+   ```
+3. Build the UCE as usual. You may need a Linux UCE builder to achieve the required folder layout.
+
+### Long Answer
+TBD
 
 ## When building a UCE, how do I change default "Core Options"?
 
