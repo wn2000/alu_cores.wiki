@@ -1,4 +1,19 @@
 # FAQs
+## Table of Contents
+- [How do I use these updated cores in "One saUCE" (**ALU 1.0 ONLY**)?](#how-do-i-use-these-updated-cores-in--one-sauce-----alu-10-only----)
+  * [Short Answer](#short-answer)
+  * [Long Answer](#long-answer)
+- [When building a UCE using the mame core, where should I put samples/cheats files?](#when-building-a-uce-using-the-mame-core--where-should-i-put-samples-cheats-files-)
+  * [Short Answer](#short-answer-1)
+  * [Long Answer](#long-answer-1)
+- [When building a UCE, how do I change default "Core Options"?](#when-building-a-uce--how-do-i-change-default--core-options--)
+- [How to build UCE for non-Arcade games using the FBNeo core?](#how-to-build-uce-for-non-arcade-games-using-the-fbneo-core-)
+- [How can I build my own cores?](#how-can-i-build-my-own-cores-)
+  * [Method 1: QEmu based virtual machine](#method-1--qemu-based-virtual-machine)
+  * [Method 2: Get RK3328 based hardware and install Linux](#method-2--get-rk3328-based-hardware-and-install-linux)
+  * [Method 3: Cross-compiling](#method-3--cross-compiling)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 ## How do I use these updated cores in "One saUCE" (**ALU 1.0 ONLY**)?
 ### Short Answer
@@ -50,6 +65,29 @@ TBD
 
 ## When building a UCE, how do I change default "Core Options"?
 TBD
+
+## How to build UCE for non-Arcade games using the FBNeo core?
+- First, have a look at this tutorial: https://forums.libretro.com/t/guide-play-non-arcade-systems-with-fbneo/22879
+- We'll use the "subsystem folder" approach from the tutorial. In this example, we'll build an UCE for the game "After Burner" for the ZX Spectrum system.
+  - The subsystem name for ZX Spectrum is `spectrum`. So create a folder `spectrum` inside the `roms` folder.
+  - Inside the `roms/spectrum` folder, put the following:
+    - ROM file (`aburner.zip`)
+    - BIOS file (`spectrum.zip`). If the ROM file already has the BIOS inside the zip, this can be skipped.
+    - `hiscore.dat` This can be a zero-sized file.
+
+    The `roms` folder after this should look like this:
+    ```
+    roms/
+    └── spectrum
+        ├── aburner.zip
+        └── hiscore.dat
+    ```
+    Note that the BIOS file is skipped as it's already inside `aburner.zip`.
+  - Finally, the `exec.sh` in the UCE should have a line like this:
+    ```
+    /emulator/retroplayer ./emu/fbneo_libretro_20210521.2.so ./roms/spectrum/aburner.zip
+    ```
+  - Build the UCE as usual. You may need a Linux UCE builder to achieve the required folder structure.
 
 ## How can I build my own cores?
 ### Method 1: QEmu based virtual machine
