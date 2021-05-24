@@ -46,3 +46,15 @@ TBD
 ## When building a UCE, how do I change default "Core Options"?
 
 ## How can I build my own cores?
+### Method 1: QEmu based virtual machine
+[Greg Meyer](https://github.com/gm2552) has a nice tutorial on setting up a Cortex-A53 Linux system which is compatible with the Legends system:  
+https://github.com/gm2552/alu-qemu-dev  
+Once it's up and running, you can simply clone a core's repository, and do a native build.  
+The drawback of this method is that the QEmu based VM runs quite slow.
+
+### Method 2: Get RK3328 based hardware and install Linux
+This is similar to method 1 except using a physical RK3328 device.
+
+### Method 3: Cross-compiling
+Set up a cross-compiling environment to build a compatible library from your host OS.
+I'm not an expert on this. Contribution welcome!
