@@ -1,6 +1,11 @@
 # FAQs
 
 ## How do I use these updated cores in "One saUCE" (**ALU 1.0 ONLY**)?
+### Short Answer
+1. Put the `.so` file inside `content/retrofe/cores` folder.
+2. Go into `content/retrofe/launchers.linux` folder, edit `mame.conf` or `fbneo.conf` by replacing the old `.so` filename with the new `.so` filename.
+
+### Long Answer
 1. Put the `.so` file inside `content/retrofe/cores` folder.
 2. Edit the corresponding launcher in `content/retrofe/launchers.linux` to use the updated core.
    - For example, if you are updating the `mame2003_plus` core, edit the `mame.conf` file with a text editor.  
@@ -44,6 +49,7 @@
 TBD
 
 ## When building a UCE, how do I change default "Core Options"?
+TBD
 
 ## How can I build my own cores?
 ### Method 1: QEmu based virtual machine
