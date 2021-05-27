@@ -7,6 +7,8 @@
   * [Short Answer](#short-answer-1)
   * [Long Answer](#long-answer-1)
 - [When building a UCE, how do I change default "Core Options"?](#when-building-a-uce-how-do-i-change-default-core-options)
+  * [Method 1](#method-1)
+  * [Method 2](#method-2)
 - [How to build UCE for non-Arcade games using the FBNeo core?](#how-to-build-uce-for-non-arcade-games-using-the-fbneo-core)
 - [How can I build my own cores?](#how-can-i-build-my-own-cores)
   * [Method 1: QEmu based virtual machine](#method-1-qemu-based-virtual-machine)
