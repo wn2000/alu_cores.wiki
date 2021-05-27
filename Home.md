@@ -62,7 +62,29 @@
 TBD
 
 ## When building a UCE, how do I change default "Core Options"?
-TBD
+Background: When using a core from RetroArch, you can access the core's options by going to Quick Menu -> Core Options. The built-in retroplayer does not have such menu. So how can we access those options? The answer is though a `retroplayer.ini` configuration file. There is a global configuration that comes with the firmware. Then each UCE can have its own configuration to override the default settings.
+
+### Method 1
+When preparing the directory structure for the UCE, put a `retroplayer.ini` into the `save` directory. Here is an example of what can be put into this file:
+```
+[Core]
+mame2003-plus_use_alt_sound=enabled
+mame2003-plus_mame_remapping=enabled
+```
+To see a list of available options for each core, you can refer to the libretro doc sites such as https://docs.libretro.com/library/mame2003_plus/.
+This repository will also be updated for such lists.
+
+Besides core options, other settings such as display mode, button remapping can also go into `retroplayer.ini`. Here is an example:
+```
+# 0: center, 1: fit, 2: fill, 3: pixel perfect
+[DisplayMode]
+1941.zip=0
+```
+By putting this into `retroplayer.ini`, the game `1941` will start in centered display mode.
+
+### Method 2
+A drawback of method 1 is that any changes to the settings are not saved. This is due to the way how the `save` directory is mounted.
+In order to make the changes to `retroplayer.ini` persistent, it needs to be put on the ext4 save partition within the UCE. This is more involved but doable with a Linux build tool.
 
 ## How to build UCE for non-Arcade games using the FBNeo core?
 - First, have a look at this tutorial: https://forums.libretro.com/t/guide-play-non-arcade-systems-with-fbneo/22879
