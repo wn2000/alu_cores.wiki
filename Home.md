@@ -64,7 +64,7 @@
 TBD
 
 ## When building a UCE, how do I change default "Core Options"?
-Background: When using a core from RetroArch, you can access the core's options by going to Quick Menu -> Core Options. The built-in retroplayer does not have such menu. So how can we access those options? The answer is though a `retroplayer.ini` configuration file. There is a global configuration that comes with the firmware. Then each UCE can have its own configuration to override the default settings.
+Background: When using a core from RetroArch, you can access the core's options by going to Quick Menu -> Core Options. The built-in retroplayer does not have such menu. So how can we access those options? The answer is through a `retroplayer.ini` configuration file. There is a global configuration that comes with the firmware. Then each UCE can have its own configuration to override the default settings.
 
 ### Method 1
 When preparing the directory structure for the UCE, put a `retroplayer.ini` into the `save` directory. Here is an example of what can be put into this file:
