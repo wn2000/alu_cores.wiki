@@ -54,12 +54,10 @@ switch is selected during install–-it should be by default).
    b. Save the file with the edits you have made.
 
 5. Take your USB drive to the AtGames machine and run the UCE
-   as normal.
-   a. Press `Pair`
-     i. Document the PIN provided.
+   as normal. 
 
-<img src="./tcctjmew.png"
-style="width:3.20347in;height:2.33518in" />
+      - Press `Pair`
+      - Document the PIN provided.
 
 6. On the PC, in your web browser, enter https://localhost:47990 .
 
@@ -67,9 +65,8 @@ style="width:3.20347in;height:2.33518in" />
   accept/bypass these as the installer uses a self-signed security
   certiﬁcate.
   
-    b. On first run, you will
-  establish your own password for the instance. DO NOT LOSE THIS.
-  Enter and verify the User and Pass of your choosing and click Login.
+    b. On first run, you will establish your own password for the instance. DO NOT LOSE THIS.
+  Enter and verify the User and Pass of your choosing and click Login. ![user_pass](https://github.com/user-attachments/assets/494455a9-4c42-4505-9487-6c1480313389)
 
     c. The page will reload as below (note version number may be different).
 
@@ -77,6 +74,8 @@ style="width:3.20347in;height:2.33518in" />
 
     The machine and PC are now paired and you should not need to take these
 pairing steps again.
+
+![hello](https://github.com/user-attachments/assets/58da8b9a-ff2a-4413-a6d6-880beceec591)
 
 7. On the machine, joy down and select Update to see
    available apps from the PC and launch them.
