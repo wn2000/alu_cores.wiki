@@ -48,7 +48,9 @@ switch is selected during install–-it should be by default).
 
 4. With your USB drive in your PC, navigate to the
    folder containing the file `moonlight.conf`, and open `moponlight.conf` in a text editor.
+
    a. Find the line: `#address = 1.2.3.4` and edit to read: `address = 192.168.0.183` (remove the `#` at the front and sub your PC IP address).
+
    b. Save the file with the edits you have made.
 
 5. Take your USB drive to the AtGames machine and run the UCE
