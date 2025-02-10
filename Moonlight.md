@@ -60,19 +60,20 @@ switch is selected during install–-it should be by default).
 style="width:3.20347in;height:2.33518in" />
 
 6. On the PC, in your web browser, enter https://localhost:47990 .
-  a. Note that you will see security warnings. You will need to
+
+    a. Note that you will see security warnings. You will need to
   accept/bypass these as the installer uses a self-signed security
   certiﬁcate.
   
-  b. On first run, you will
+    b. On first run, you will
   establish your own password for the instance. DO NOT LOSE THIS.
   Enter and verify the User and Pass of your choosing and click Login.
 
-  c. The page will reload as below (note version number may be different).
+    c. The page will reload as below (note version number may be different).
 
-  d. Click on PIN in the top menu bar and enter the PIN from the machine.
+    d. Click on PIN in the top menu bar and enter the PIN from the machine.
 
-The machine and PC are now paired and you should not need to take these
+    The machine and PC are now paired and you should not need to take these
 pairing steps again.
 
 7. On the machine, joy down and select Update to see
@@ -88,11 +89,12 @@ PC.
 1. On the PC, in the Sunshine web interface, click on Applications in the top menu.
 2. Click "Add New"
 3. As a minimum, 2 fields must be completed.
-  a. Application Name - how the user desires the application to be shown on
+
+    a. Application Name - how the user desires the application to be shown on
   the machine--e.g. "EpicGames"
 
-  b. Command – the path to the application's executable on the PC-–e.g.
-  "G:\Epic\EpicGames\Launcher\Portal\Binaries\Win32\EpicGamesLauncher.exe"
+    b. Command – the path to the application's executable on the PC-–e.g.
+  `G:\EpicGames\Launcher\Portal\Binaries\Win32\EpicGamesLauncher.exe`.
 
 4. After adding apps in the Sunshine service, you will need to run the
    refresh command in the Moonlight menu again to see them.
@@ -105,20 +107,21 @@ PC.
 2. When using an application on the machine, to toggle between
   mouse emulation mode and controller, hold P1 Start.
 
-  a. When in mouse emulation mode A is L click and B is R click.
+    a. When in mouse emulation mode A is L click and B is R click.
   Trackball moves the mouse pointer.
 
-  b. Unfortunately, at the moment, there is no way to display when mouse
+    b. Unfortunately, at the moment, there is no way to display when mouse
   emulation mode is active and it can be a little confusing which
   mode you are in so some patience is necessary.
 
 3. If there are no apps showing on the machine after refreshing, check the
    PC to be sure the Sunshine service is running.
 
-  a. In the Windows search bar, type Services.msc.
-  b. Scroll down to SunshineService.
-    i. If it is not running, Start it.
-    ii. If it is running, restart it to try to correct the issue.
+     a. In the Windows search bar, type Services.msc.
+
+     b. Scroll down to SunshineService.
+        <br/>If it is not running, Start it.
+        <br/>If it is running, restart it to try to correct the issue.
 
 4. Exiting the streaming session to go back to Moonlight menu is achieved by
    selecting R1+SELECT+START(Z+REWIND+P1 START). *NOTE*: The application
