@@ -66,7 +66,7 @@ switch is selected during install–-it should be by default).
   certiﬁcate.
   
     b. On first run, you will establish your own password for the instance. DO NOT LOSE THIS.
-  Enter and verify the User and Pass of your choosing and click Login. ![user_pass](https://github.com/user-attachments/assets/494455a9-4c42-4505-9487-6c1480313389)
+  Enter and verify the User and Pass of your choosing and click Login.<br/>![user_pass](https://github.com/user-attachments/assets/494455a9-4c42-4505-9487-6c1480313389)
 
     c. The page will reload as below (note version number may be different).
 
